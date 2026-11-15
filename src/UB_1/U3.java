@@ -56,3 +56,11 @@ void main(){
         IO.println("Schrittziel ohne zusätzliche Trainingsrunden erreicht: " + schritte);
     }
 }
+
+//Zuerst definiere ich die Variablen. Die ersten beiden sind final, weil sie laut Aufgabe konstant bleiben. Dann lese ich Name, Alter und Schritte ein und setze das Standardziel.
+//
+//Danach prüfe ich in einer if-Bedingung, ob die Person unter 18 ist, und berechne das neue, niedrigere Ziel. Wenn ja, schaue ich, ob die Schritte dafür reichen, und gebe das aus. Wenn die Person 18 oder älter ist, gilt direkt das normale Ziel von 10.000 Schritten.
+//
+//Anschließend frage ich ab, wie viele Schritte eine Trainingsrunde hat, und starte eine Schleife. In der Schleife rechne ich so lange Runden dazu, bis das Schrittziel erreicht ist.
+//
+//Zum Schluss vergleiche ich die Gesamtzahl der Zusatzschritte, sage ob das Training leicht, moderat oder intensiv war, und gebe das Endergebnis
